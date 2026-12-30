@@ -53,3 +53,5 @@ details summary{cursor:pointer;color:var(--gris);padding:8px 0}.vide{color:var(-
 .app-ios{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}.app-ios :is(input,textarea,dd,td,.cleR,.petit){-webkit-user-select:text;user-select:text}
 .photo{display:block;max-width:100%;max-height:70vh;margin:0 auto;user-select:auto;-webkit-touch-callout:default}.guide{padding-left:22px}.guide li{margin:10px 0}
 .lecture li{align-items:flex-start}.lecture .lu{white-space:pre-line;overflow-wrap:anywhere}.lecture select,.lecture input{margin-top:2px;width:100%}.lecture li>div:first-child{flex:1;min-width:0}
+.liste-t b.suite{font-weight:400;color:var(--gris)}.liste-t td select{min-width:150px}
+@media(min-width:1100px){.liste-t td .g{flex-wrap:nowrap}}

@@ -1,5 +1,5 @@
 // Garde l'application sur l'appareil pour l'ouvrir sans Internet. Ne voit jamais vos données.
-const V = 'mbdp-0177b11fad1f', F = ["./","app.bin","app.css","fonts/archivo.woff2","fonts/hanken.woff2","icone-192.png","icone-512.png","icone.svg","lanceur.js","manifest.webmanifest","pdf.js"];
+const V = 'mbdp-e1e69848a421', F = ["./","app.bin","app.css","fonts/archivo.woff2","fonts/hanken.woff2","icone-192.png","icone-512.png","icone.svg","lanceur.js","manifest.webmanifest","pdf.js"];
 addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(F.map(f => new Request(f, { cache: 'reload' })))).then(() => skipWaiting()))); // prête : active tout de suite, le lanceur recharge ou propose
 addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith('mbdp-') && k !== V) await caches.delete(k); else if (k.startsWith('lecteur-scan-') && k !== 'lecteur-scan-7') await caches.delete(k); await clients.claim(); })()));
 addEventListener('message', e => { if (e.data === 'activer') skipWaiting(); });
